@@ -66,6 +66,10 @@ When developing against the `dev` branch of this repository, require it explicit
 
 ## Release notes
 
+### 1.0.8
+
+- Requires `proovit/laravel-billing` 1.0.8, which supports `brick/math` 0.14 through 0.20
+
 ### 1.0.7
 
 - Fixed record URLs across billing tables, relation managers, and widgets so Filament pages resolve the correct resource record
